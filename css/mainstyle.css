@@ -1,0 +1,14 @@
+#mysite
+{
+    background-color: rgba(61,13,255, 40%);
+    text-align: center;
+}
+.link
+{
+    display: inline-block;
+    margin: 0px 150px 0px 200px;
+}
+#links
+{
+    background-color:  rgba(61,13,255, 20%);;
+}
